@@ -1,20 +1,20 @@
 {
-  "name": "mempalace",
-  "package": "mempalace",
-  "version": "1.0.0",
-  "title": "مكتبة mempalace — مكتبة mempalace للغة APL للغة APL",
-  "description": "مكتبة mempalace للغة APL. كلمات عربية للغة APL تلف حزمة mempalace.",
-  "entry": "mempalace_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mempalace"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mempalace"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mempalace"
+ "name": "mempalace",
+ "package": "mempalace",
+ "version": "1.0.0",
+ "title": "مكتبة mempalace للغة APL",
+ "description": "مكتبة mempalace للغة APL. كلمات عربية للغة APL تلف حزمة mempalace.",
+ "entry": "mempalace_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mempalace"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mempalace"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mempalace"
 }
