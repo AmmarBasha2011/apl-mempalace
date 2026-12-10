@@ -3,7 +3,7 @@
  "package": "mempalace",
  "version": "1.0.0",
  "title": "مكتبة mempalace للغة APL",
- "description": "مكتبة mempalace للغة APL. كلمات عربية للغة APL تلف حزمة mempalace.",
+ "description": "بناء ذاكرة قابلة للبحث لوكلاء الذكاء الاصطناعي بأسماء عربية: تنقية الأسماء وقيم المعرفة.",
  "entry": "mempalace_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
